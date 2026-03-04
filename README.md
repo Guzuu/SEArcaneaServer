@@ -1,140 +1,140 @@
-# ARCANEA — Edycja 3
+# ARCANEA — Edition 3
 
-Zestaw modów i konfiguracja serwera **Space Engineers** dla serwera Arcanea, Edycja 3.
+A mod collection and server configuration for **Space Engineers**, Arcanea server — Edition 3.
 
-🔗 **Kolekcja modów na Steam Workshop:** [Arcanea Edycja 3](https://steamcommunity.com/workshop/filedetails/?id=2429490168)
+🔗 **Steam Workshop collection:** [Arcanea Edition 3](https://steamcommunity.com/workshop/filedetails/?id=2429490168)
 
-> **Wskazówka:** Mody warto trzymać osobno — jeśli jeden ulegnie awarii, pozostałe nadal działają. Są tworzone niezależnie od siebie.
+> **Tip:** It's best to keep the mods separate — if one breaks, the others will still work. They are built independently of each other.
 
 ---
 
-## 📦 Wdrożone mody
+## 📦 Included Mods
 
-### 1. ARCANEA 2187 — Mod Serwerowy
+### 1. ARCANEA 2187 — Server Mod
 
-Zawiera unikalny **Skybox** wspierający narrację RP. Lokalizacja systemu oparta jest na prawdziwym umiejscowieniu w naszym wszechświecie i rekonstruuje widok z **Galaktyki Trójkąta (Triangulum Galaxy)**.
+Features a unique **Skybox** designed to support RP storytelling. The system's location is based on our real position in the universe and reconstructs the view from the **Triangulum Galaxy**.
 
-**Zmiany:**
-- Nowe prędkości statków zależne od ich wielkości
-- Zmiany w generowaniu asteroid
-- Ustandaryzowane wartości niektórych przedmiotów sprzedawanych przez stacje NPC
+**Changes:**
+- New ship speeds based on ship size
+- Changes to asteroid generation
+- Standardized prices for certain items sold at NPC stations
 
-> ⚠️ **Uwaga:** Z tego moda należy usunąć plik `VoxelMaterials_asteroids`, gdyż w przyszłości może kolidować z modem *Arcanea Resources Mod*. Na chwilę obecną jest on nadpisywany przez odpowiednią kolejność wczytywania modów.
+> ⚠️ **Note:** The `VoxelMaterials_asteroids` file should be removed from this mod, as it may conflict with the *Arcanea Resources Mod* in the future. For now it is being overwritten by the mod load order.
 
 ---
 
 ### 2. Arcanea Resources Mod
 
-Wprowadza zmiany w generatorze surowców oraz drobne zmiany w ekonomii.
+Reworks the resource generator and makes minor economy changes.
 
-**Rozmieszczenie surowców:**
+**Resource distribution:**
 
-| Lokacja | Surowce |
+| Location | Resources |
 |---|---|
-| Ziemia | Wszystko poza platyną, uranem i złotem |
-| Księżyc | Platyna, kobalt, złoto (mało), lód na biegunach |
-| Alien | Wszystko poza srebrem i platyną; uran — dosyć głęboko i nie tak dużo |
-| Europa | Wyłącznie lód |
-| Asteroidy | Żelazo, nikiel, krzem |
+| Earth | Everything except platinum, uranium, and gold |
+| Moon | Platinum, cobalt, small amounts of gold, ice at the poles |
+| Alien Planet | Everything except silver and platinum; uranium fairly deep and not in large amounts |
+| Europa | Ice only |
+| Asteroids | Iron, nickel, silicon |
 
-**Ekonomia:**
-- Nie można kupić od NPC sztabek oraz rudy platyny, srebra, złota ani uranu
-- Nie można kupić przedmiotów i komponentów zawierających platynę, uran ani złoto
-- Powyższe ograniczenia **nie dotyczą** pojazdów i statków
-- Nadal można sprzedawać wszystko oraz kupować statki i pojazdy
+**Economy:**
+- You cannot buy platinum, silver, gold, or uranium ingots or ore from NPCs
+- You cannot buy items or components containing platinum, uranium, or gold from NPCs
+- These restrictions do **not** apply to vehicles and ships
+- You can still sell everything and buy ships and vehicles freely
 
 ---
 
 ### 3. Arcanea Respawn Mod
 
-Respawn Pod wyłącznie na Ziemi. Zmodyfikowana wersja poda zawiera:
-- LCD z ważnymi informacjami
-- 6 dodatkowych magazynków
-- 10 medkitów
-- 10 powerkitów
+Respawn Pods are available on Earth only. The modified pod includes:
+- An LCD screen with important server information
+- 6 extra magazines
+- 10 medkits
+- 10 powerkits
 
 ---
 
 ### 4. Arcanea Stations
 
-Dodaje **3 stacje** stworzone przez graczy Arcanei do puli prefabów oraz nową frakcję NPC — **TAU Traders**.
+Adds **3 player-built stations** to the prefab pool and introduces a new NPC faction — **TAU Traders**.
 
-**GPS stacji:**
+**Station GPS coordinates:**
 ```
-GPS:Stacja Terra:717528.23:-449446.39:-478228.46:#FF75C9F1:
-GPS:Stacja Pas:-248505.37:26263.92:-12873.72:#FF75C9F1:
-GPS:Stacja Centrum:0:0:0:#FF75C9F1:
+GPS:Station Terra:717528.23:-449446.39:-478228.46:#FF75C9F1:
+GPS:Station Belt:-248505.37:26263.92:-12873.72:#FF75C9F1:
+GPS:Station Center:0:0:0:#FF75C9F1:
 ```
 
 ---
 
 ### 5. Arcanea Limits Fix
 
-Łączy limity bloków w następujący sposób:
-- Assemblery / Industrial Assemblery → jeden wspólny limit
-- Rafinerie / Industrial Rafinerie → jeden wspólny limit
-- Sortery / Industrial Sortery → jedna osobna grupa
+Merges block limits as follows:
+- Assemblers / Industrial Assemblers → one shared limit
+- Refineries / Industrial Refineries → one shared limit
+- Sorters / Industrial Sorters → one separate group
 
 ---
 
-## 🌌 Układ słoneczny
+## 🌌 Solar System
 
-Zbiorowisko asteroid obok centrum układu to w rzeczywistości pas asteroid złożony z ręcznie wklejonych asteroid uranu, złota i magnezu. Asteroidy te podlegają czyszczeniu voxeli i w związku z tym się regenerują.
+The asteroid cluster near the center of the system is actually a hand-placed asteroid belt made up of manually pasted uranium, gold, and magnesium asteroids. These asteroids are subject to voxel cleanup and therefore regenerate over time.
 
 ---
 
-## ⚙️ Ustawienia serwera
+## ⚙️ Server Settings
 
-| Ustawienie | Wartość | Opis |
+| Setting | Value | Description |
 |---|---|---|
-| Limit świata | 5 000 km średnicy | Po wyjściu poza limit gracz otrzymuje ostrzeżenie, statek znika, postać ginie. Nie można wykonać skoku jump drive'em poza granicę. |
-| Gęstość asteroid | 0.05 (z 0.35) | Asteroidy oddalone od siebie o ~40 km |
-| Głowy rotorów, advanced rotorów i pistonów | Usunięte z limitów | Bloki te są używane dekoracyjnie (także przez NPC). Brak limitu na głowy nie wpływa na limit funkcjonalnych części. |
+| World boundary | 5,000 km diameter | Going past the limit triggers a warning, then the ship disappears and the character dies. Jump drives cannot jump past this boundary (same behavior as jumping into a planet). |
+| Asteroid density | 0.05 (down from 0.35) | Asteroids are now spaced roughly 40 km apart |
+| Rotor heads, advanced rotor heads, and piston heads | Removed from block limits | These blocks are used decoratively (including by NPC ships). Removing the limit on heads does not affect the limit on the functional parts. |
 
-Każdy Respawn Pod posiada informację o limicie świata oraz GPS centrum.
+Every Respawn Pod contains information about the world boundary and a GPS coordinate for the world center.
 
-Pozostałe ustawienia bez zmian — zgodnie z konfiguracją poprzedniej edycji Arcanei.
+All other settings remain unchanged from the previous Arcanea edition config.
 
 ---
 
-## 💾 Pliki świata
+## 💾 World Saves
 
-Dołączone są dwa pliki save:
+Two world save files are included:
 
-| Plik | Opis |
+| File | Description |
 |---|---|
-| `[PL] Galaktyka TriangulumAE` | Świat z wygenerowaną ekonomią i stacjami z moda Arcanea Stations |
-| `[PL] Galaktyka TriangulumBE` | Świat z **wyłączoną** ekonomią, bez stacji Arcanea Stations — zapasowy na wypadek problemów z ekonomią lub konieczności restartu |
+| `[PL] Galaktyka TriangulumAE` | World with economy already generated and Arcanea Stations placed |
+| `[PL] Galaktyka TriangulumBE` | World with economy **disabled** and no Arcanea Stations — a backup in case of economy issues or if a restart is needed |
 
-> **Uwaga:** Oba save'y posiadają identyczny zestaw pozostałych modów i ten sam układ słoneczny. Różni je wyłącznie ekonomia (frakcje i stacje NPC można wygenerować tylko raz per save).
-
----
-
-## 🚀 Instrukcja instalacji
-
-1. Wyczyść folder `Torch/Instance/Saves`
-   > Przenieś obecne save'y w bezpieczne miejsce w celach archiwalnych.
-2. Wklej odpowiedni folder save'a.
-3. Uruchom Torcha.
-4. Wejdź w **Configuration**, wybierz świat z listy i kliknij **Import World Config**.
-5. Sprawdź zakładkę **Mody** — upewnij się, że wszystkie 4 mody są na liście.
-6. Uruchom świat.
-
-### Alternatywny bezpieczny respawn
-
-Ze względu na to, że bloki należące do NPC mają ustawione *Share with my faction* (co jest nadpisywane przy resetowaniu stacji), bezpieczny respawn na stacji nie mógł zostać zrealizowany standardowo. Przygotowany został oddzielny grid do wklejenia po starcie serwera.
-
-🔗 [Link do gridu na Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2433380137)
+> **Note:** Both saves share the same mod list and the same solar system layout. The only difference is the economy. NPC factions and stations can only be generated **once per save**, so having a clean backup is essential.
 
 ---
 
-## ⚠️ Znane problemy
+## 🚀 Installation Guide
 
-- **Unikalne oferty handlowe** — stworzenie unikalnych ofert wymagałoby dodatkowego moda do ekonomii oraz więcej prefabów. Na chwilę obecną TAU Traders pozostaje standardową frakcją NPC typu Traders.
+1. Clear your `Torch/Instance/Saves` folder
+   > Move your current saves somewhere safe for archiving first.
+2. Paste in the appropriate save folder.
+3. Launch Torch.
+4. Go to **Configuration**, select the world from the list, and click **Import World Config**.
+5. Check the **Mods** tab and make sure all 4 mods are present.
+6. Start the world.
+
+### Alternative Safe Respawn
+
+Because all blocks belonging to NPCs are set to *Share with my faction* — which gets overwritten whenever a station resets, which happens fairly often — a safe respawn point on one of the Arcanea Stations could not be implemented natively. A separate grid was created to be pasted in after the server starts.
+
+🔗 [Grid on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2433380137)
 
 ---
 
-## 👥 Autorzy
+## ⚠️ Known Issues
 
-**Opracował:** Dizzy  
-**Pomoc w realizacji:** aktg.pl, Tyberiasz i inni
+- **Unique trade offers** — creating unique offers for TAU Traders would require an additional economy mod and more prefabs. For now, TAU Traders remains a standard NPC Trader faction.
+
+---
+
+## 👥 Credits
+
+**Created by:** Dizzy  
+**Help and contributions:** aktg.pl, Tyberiasz, and others
